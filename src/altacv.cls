@@ -361,7 +361,7 @@
 }
 
 
-% Define custom Kotlin icon command
+% Define custom icons command
 \newcommand{\kotlinicon}{
     \resizebox{1em}{!}{
         \begin{tikzpicture}[y=0.8pt, x=0.8pt, yscale=-1, xscale=1, inner sep=0pt, outer sep=0pt]
@@ -370,6 +370,26 @@
         \end{tikzpicture}
     }
 }
+
+\newcommand{\darticon}{
+    \resizebox{1em}{!}{
+        \begin{tikzpicture}[y=0.8pt, x=0.8pt, yscale=-1, xscale=1, inner sep=0pt, outer sep=0pt]
+% Include your SVG content here
+        \node[anchor=south west, inner sep=0] (image) at (0,0) {\includegraphics[width=1em]{dart}};
+        \end{tikzpicture}
+    }
+}
+
+\newcommand{\fluttericon}{
+    \resizebox{1em}{!}{
+        \begin{tikzpicture}[y=0.8pt, x=0.8pt, yscale=-1, xscale=1, inner sep=0pt, outer sep=0pt]
+% Include your SVG content here
+        \node[anchor=south west, inner sep=0] (image) at (0,0) {\includegraphics[width=1em]{icon_flutter}};
+        \end{tikzpicture}
+    }
+}
+
+
 
 
 \newcommand{\icon}[1]{%

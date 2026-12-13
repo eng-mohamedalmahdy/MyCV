@@ -107,6 +107,18 @@
 
 \setlength\multicolsep{0pt}
 
+% One labelled line per skill group, aligned in two columns
+\newcommand{\skillrow}[2]{\noindent
+\begin{minipage}[t]{0.18\linewidth}\raggedright\small\bfseries #1\end{minipage}%
+\begin{minipage}[t]{0.82\linewidth}\raggedright\small #2\end{minipage}\par\smallskip}
+
+% Keep words whole at line ends
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=2em
+
+\usepackage{needspace}
+
 \begin{document}
 
 \name{Mohamed Almahdy}
@@ -132,7 +144,7 @@
 \textbf{Full Stack Software Engineer} with \textbf{5 years} of experience in Kotlin, Java, Swift, and Dart, shipping web, mobile, and server-side software.
 Successfully created \textbf{10+ Apps} in \textbf{Android, iOS, Flutter, and KMP}, improving app stability by \textbf{40\%} and performance by \textbf{30\%}.
 Enhanced engagement by \textbf{25\%} and reduced API response time by \textbf{50\%}.
-Skilled in product thinking, identifying critical business opportunities and enhancing product strategy.
+Strong product thinking and business focus.
 
 \end{quote}
 
@@ -144,15 +156,15 @@ Skilled in product thinking, identifying critical business opportunities and enh
 
 \cvevent{Mobile Application Developer}{| \href{https://www.linkedin.com/company/tawuniya/}{\textbf{Tawuniya}}}{11/2024 -- Now}{Riydah, KSA (Remote)}
 \begin{itemize}
-\item Developing the \href{https://play.google.com/store/apps/details?id=za.co.vitalitydrive.tawuniya}{\textbf{Tawuniya Drive App}}, a mobility and insurance companion app enhancing driving safety through telematics and real-time user engagement features.
-\item Collaborated on the \textbf{Tawuniya Drive SDK}, a Kotlin Multiplatform (KMP) SDK encapsulating domain \& data layers to ensure consistency, scalability, and developer productivity across shared modules.
-\item Working on migrating native applications to \textbf{Flutter}, bridging native platform SDKs via \textbf{Method Channels} and applying \textbf{BLoC} state management with \textbf{Clean Architecture}.
+\item Developing the \href{https://play.google.com/store/apps/details?id=za.co.vitalitydrive.tawuniya}{\textbf{Tawuniya Drive App}}, a mobility and insurance companion app improving driving safety with telematics.
+\item Collaborated on the \textbf{Tawuniya Drive SDK}, a Kotlin Multiplatform (KMP) SDK sharing domain \& data layers across apps.
+\item Migrating native apps to \textbf{Flutter} with \textbf{Method Channels}, \textbf{BLoC}, and \textbf{Clean Architecture}.
 \end{itemize}
 \divider
 
 \cvevent{Mobile Application Developer}{| \href{https://www.linkedin.com/company/thekupe-consultancy/}{\textbf{The Kupe Consultancy}}}{03/2024 -- 11/2024}{Remote}
 \begin{itemize}
-\item Fully developed 2 KMP production apps: \hyperlink{ion}{\textbf{Ion Community}} (residential community platform, MVI + Compose Multiplatform) and \textbf{Ures} (real estate CRM for lead \& property management), applying \textbf{Clean Architecture} and \textbf{Ktor Client}.
+\item Built 2 KMP production apps: \hyperlink{ion}{\textbf{Ion Community}} (residential community) and \textbf{Ures} (real estate CRM), using \textbf{Ktor Client}.
 \end{itemize}
 \divider
 
@@ -177,81 +189,16 @@ Skilled in product thinking, identifying critical business opportunities and enh
 % ----- EXPERIENCE -----
 
 
-\columnratio{0.33}
-
-% Start a 2-column paracol. Both the left and right columns will automatically
-% break across pages if things get too long.
-
-
-
-\begin{paracol}{2}
-
-% ----- LEARNING -----
-
-\cvsection{Languages}
-\cvtag{Kotlin}
-\cvtag{Java}
-\cvtag{Swift}
-\cvtag{Dart}
-
-\cvsection{Backend \& Web}
-\cvtag{Ktor}
-\cvtag{PostgreSQL}
-\cvtag{Exposed}
-\cvtag{JWT Auth}
-\cvtag{Node.js SSR}
-\cvtag{Compose HTML}
-\cvtag{Kobweb}
-\cvtag{Playwright}
-\cvtag{Cloudflare Pages}
-
-\cvsection{Frameworks}
-\cvtag{Android}
-\cvtag{KMP}
-\cvtag{iOS}
-\cvtag{Flutter}
-
-\cvsection{Android Tools}
-\cvtag{Compose}
-\cvtag{Coroutines}
-\cvtag{Retrofit}
-\cvtag{Koin \& Hilt}
-\cvtag{WorkManager}
-\cvtag{Room}
-
-
-\cvsection{IOS Tools}
-\cvtag{SwiftUI}
-\cvtag{UIKit}
-\cvtag{Core Data}
-\cvtag{Combine}
-
-\cvsection{Flutter Tools}
-\cvtag{BLoC}
-\cvtag{Method Channels}
-\cvtag{GetIt}
-\cvtag{Injectable}
-\cvtag{Dio}
-\cvtag{Hive}
-\cvtag{Freezed}
-\cvtag{go\_router}
-\cvtag{Shorebird}
-\cvtag{dartz}
-
-\switchcolumn
-
-
-% ----- EDUCATION -----
-\cvsection{Education}
-\cvevent{B.S. in Computer Engineering | \textbf{Al-Azhar University}}{\hfill\faCalendar 2017--2021}{}
-\normalsize\begin{itemize}
-\item Graduation Project: \textbf{Zakerly ( E-learning Mobile App )} Grade : \textbf{Excellent}
-\end{itemize}
-% ----- EDUCATION -----
-
+\cvsection{Technical Skills}
+\skillrow{Languages}{Kotlin, Java, Swift, Dart}
+\skillrow{Backend \& Web}{Ktor, PostgreSQL, Exposed, JWT Auth, Node.js SSR, Compose HTML, Kobweb, Playwright, Cloudflare Pages}
+\skillrow{Frameworks}{Android, KMP, iOS, Flutter}
+\skillrow{Android Tools}{Compose, Coroutines, Retrofit, Koin \& Hilt, WorkManager, Room}
+\skillrow{iOS Tools}{SwiftUI, UIKit, Core Data, Combine}
+\skillrow{Flutter Tools}{BLoC, Method Channels, GetIt, Injectable, Dio, Hive, Freezed, go\_router, Shorebird, dartz}
 
 \cvsection{SKILLS \& EXPERTISE}
-{\normalsize\begin{itemize}
+{\small\begin{itemize}
 
 \item \textbf{Software Architecture}: Expert in \textbf{MVVM, Clean Architecture}, \& \textbf{SOLID}.
 \item \textbf{Async Programming}: Coroutines, GCD, and Rx for concurrency.
@@ -267,23 +214,13 @@ Skilled in product thinking, identifying critical business opportunities and enh
 
 \end{itemize}}
 
-
-%% ----- Books -----
-%\cvsection{Recent Books Readings}
-%\begin{multicols}{3}
-%
-%{\small\begin{itemize}
-%\item[\textcolor{PrimaryColor}{\faBook}] Clean Mobile Arch.
-%\item[\textcolor{PrimaryColor}{\faBook}] Clean Arch.
-%\item[\textcolor{PrimaryColor}{\faBook}] Gradle for Android
-%\item[\textcolor{PrimaryColor}{\faBook}] Head First OOA/D
-%\item[\textcolor{PrimaryColor}{\faBook}] Algos Unplugged
-%\item[\textcolor{PrimaryColor}{\faTrello}] \href{https://trello.com/b/pkZlgQVu/my-readings-board}{My book list: \textbf{\textcolor{TertiaryColor}{HERE}}}
-%\end{itemize}}
-%\end{multicols}
-
-% ----- Books -----
-\end{paracol}
+\noindent\begin{minipage}{\linewidth}
+\cvsection{Education}
+\cvevent{B.S. in Computer Engineering | \textbf{Al-Azhar University}}{\hfill\faCalendar 2017--2021}{}
+\normalsize\begin{itemize}
+\item Graduation Project: \textbf{Zakerly ( E-learning Mobile App )} Grade : \textbf{Excellent}
+\end{itemize}
+\end{minipage}\par
 
 \cvsection{Projects}
 \vspace{2px}
@@ -293,8 +230,8 @@ Skilled in product thinking, identifying critical business opportunities and enh
 
 \cvevent{}{\cvrepo{\color{GitHubColor}\underline{\textbf{Store Lite}|\faGlobe\ Live landing page}}{https://storelite.pages.dev/}}{}{}
 \begin{itemize}
-\item SaaS online-store builder for small sellers in Egypt (in development): seller app on web, Android \& iOS, plus a buyer storefront.
-\item Built the Kotlin Multiplatform clients against mock data, with a \textbf{Node.js} server-side rendering service for storefront pages and \textbf{Playwright} end-to-end tests.
+\item SaaS online-store builder for small sellers in Egypt (in development): seller app and buyer storefront.
+\item Built the KMP clients (on mock data), a \textbf{Node.js} rendering service, and \textbf{Playwright} tests.
 \item \textbf{Tech Stack}: Kotlin Multiplatform, Compose, Compose HTML, Kobweb, MVI, Koin, Arrow, Node.js, Cloudflare Pages
 \end{itemize}
 \divider
@@ -325,7 +262,7 @@ Skilled in product thinking, identifying critical business opportunities and enh
 \hypertarget{samoolah}{}
 \cvevent{}{\cvrepo{\color{AndroidGreenColor}\underline{\textbf{Samoolah}|\faLock\faAndroid}}{https://play.google.com/store/apps/details?id=com.dtag.samoolah.customer}}{}{}
 \begin{itemize}
-\item Services provider app with dual distributions: customer-facing app for booking services and technician app for service fulfillment.
+\item Services provider app with dual distributions: customer booking app and technician fulfillment app.
 \item \textbf{Tech Stack}: MVVM, Modularization, Jetpack Compose, Retrofit, Navigation Component, Kotlin Coroutines \& Flows
 \end{itemize}
 \divider
@@ -337,8 +274,8 @@ Skilled in product thinking, identifying critical business opportunities and enh
 
 \cvevent{\color{FlutterBlueColor}}{\cvrepo{\color{FlutterBlueColor}\underline{\textbf{Shihab}|\fluttericon\faGooglePlay}}{https://play.google.com/store/apps/details?id=com.shihab.ecosystemapp}}{}{}
 \begin{itemize}
-\item Car services super app (car wash, oil change, tires, rentals, car buying, wallet) in Arabic and English.
-\item Contributed to the app and its Dart ecosystem SDK: service API integrations, payment and wallet flows, error and retry states, and route guard tests.
+\item Car services super app (car wash, tires, rentals, wallet) in Arabic and English.
+\item Contributed to the app and Dart SDK: API integrations, payment flows, retry states, and tests.
 \item \textbf{Tech Stack}: Flutter, Dart, BLoC, GetIt, Dio, Freezed, dartz, Firebase
 \end{itemize}
 \divider
@@ -353,7 +290,7 @@ Skilled in product thinking, identifying critical business opportunities and enh
 \hypertarget{whizzy}{}
 \cvevent{}{\cvrepo{\color{SwiftOrangeColor}\underline{\textbf{Whizzy}|\faApple}}{https://github.com/eng-mohamedalmahdy/Whizzy-overview}}{}{}
 \begin{itemize}
-\item Vehicle rental mobile app designed to simplify the process of renting vehicles for short rides with seamless booking experience.
+\item Vehicle rental mobile app designed to simplify the process of renting vehicles for short rides with easy booking.
 \item \textbf{Tech Stack}: SwiftUI, MVVM, Alamofire, Kingfisher, Combine \& GCD
 \end{itemize}
 \divider
@@ -371,14 +308,15 @@ Skilled in product thinking, identifying critical business opportunities and enh
 
 
 \vspace{6px}
+\needspace{10\baselineskip}
 \cvsubsection{\color{KotlinPurbleBlueColor}\kotlinicon Kotlin Multiplatform Projects}
 \vspace{2px}
 
 \cvevent{}{\cvrepo{\color{KotlinPurbleBlueColor}\underline{\textbf{HappyTail}|\kotlinicon \faGithub}}{}}{}{}
 \begin{itemize}
-\item Veterinary clinic and pet care platform with dual applications: customer app for booking services and shopping, plus driver app for service delivery.
+\item Veterinary clinic and pet care platform with dual applications: a customer booking and shopping app, plus a driver app.
 \item Built with Kotlin Multiplatform (KMP) for seamless cross-platform development across Android \& iOS.
-\item \textbf{Tech Stack}: MVVM, Compose Multiplatform, Koin DI, Ktor, Navigation Compose, KotlinX Serialization, Coil 3, Moyasar Payment SDK, MapLibre Maps, Moko Resources
+\item \textbf{Tech Stack}: MVVM, Compose Multiplatform, Koin DI, Ktor, Navigation Compose, Coil 3, Moyasar, MapLibre
 \end{itemize}
 \divider
 
@@ -397,7 +335,7 @@ Skilled in product thinking, identifying critical business opportunities and enh
 
 \cvevent{\color{KotlinPurbleBlueColor}\textbf{Ures}| \kotlinicon }{}{}{}
 \begin{itemize}
-\item Real estate CRM companion app designed to help sales agents and brokers manage leads, properties, and client interactions efficiently.
+\item Real estate CRM companion app helping sales agents and brokers manage leads and properties.
 \item \textbf{Tech Stack}: MVI, Compose Multiplatform, Ktor, KotlinX Serialization, Coil
 \end{itemize}
 \divider

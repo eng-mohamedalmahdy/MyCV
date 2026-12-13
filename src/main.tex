@@ -50,16 +50,7 @@
 \definecolor{AndroidGreenColor}{HTML}{689F38}
 \definecolor{SwiftOrangeColor}{HTML}{f05039}
 \definecolor{iOSBlueColor}{HTML}{007AFF}
-\definecolor{FlutterBlueColor}{HTML}{29b6f6}
 
-
-% Another Colorful and Creative Palette
-%PINK
-%\definecolor{PrimaryColor}{HTML}{E13F79}    % Main text and headings (Pink)
-%\definecolor{SecondaryColor}{HTML}{5B7FC5}  % Subheadings and accents (Light Pink)
-%\definecolor{TertiaryColor}{HTML}{5B7FC5}   % Highlight or accent color (Light Blue)
-%\definecolor{QuaternaryColor}{HTML}{ACD68B} % Alternative accent color (Pale Green)
-%\definecolor{BackgroundColor}{HTML}{F5F5F5}  % Background color (Light Gray)
 
 % Eye-Appealing Color Palette
 \definecolor{PrimaryColor}{HTML}{2C3E50}  % Main text and headings (Deep Blue-Gray)
@@ -94,23 +85,16 @@
 \renewcommand{\itemmarker}{{\small\textbullet}}
 \renewcommand{\ratingmarker}{\faCircle}
 
-%% sample.bib contains your publications
-%% \addbibresource{sample.bib}
-% \documentclass[12pt]{scrartcl}
 \usepackage{lipsum}
 \usepackage{wasysym}
-%\usepackage{lstdoc}
-%
-%
 \usetikzlibrary{calc}
-%
 
 \setlength\multicolsep{0pt}
 
 \begin{document}
 
 \name{Mohamed Almahdy}
-\tagline{Mobile Applications Developer}
+\tagline{Senior Android \& Kotlin Multiplatform (KMP) Engineer}
 \personalinfo{
 \email{engmohamedalmahdy@gmail.com}\smallskip
 \mobile{+201096475710}
@@ -122,59 +106,41 @@
 
 \makecvheader
 
-
 % ----- ABOUT ME -----
-
 
 \cvsection{Profile}
 \begin{quote}
-
-\textbf{Mobile Apps Engineer} with \textbf{5 years} of experience in Kotlin, Java, Swift, and Dart.
-Successfully created \textbf{10+ Apps} in \textbf{Android, iOS, Flutter, and KMP}, improving app stability by \textbf{40\%} and performance by \textbf{30\%}.
-Enhanced engagement by \textbf{25\%} and reduced API response time by \textbf{50\%}.
-Skilled in product thinking, identifying critical business opportunities and enhancing product strategy.
-
-
-
+    \textbf{Senior Mobile Engineer} with \textbf{5+ years} building production \textbf{Android}, \textbf{KMP} apps/SDKs, and \textbf{iOS}. Proven owner of core repos, build modernization, and release-critical blockers (\textbf{16KB compliance}, \textbf{Gradle bytecode patching}, Kotlin/AGP upgrades).
 \end{quote}
-
-
-% ----- ABOUT ME -----
 
 % ----- EXPERIENCE -----
 \cvsection{Experience}
 
-\cvevent{Mobile Application Developer}{| \href{https://www.linkedin.com/company/tawuniya/}{\textbf{Tawuniya}}}{11/2024 -- Now}{Riydah, KSA (Remote)}
+\cvevent{Mobile Application Developer (Android / KMP)}{| \href{https://www.linkedin.com/company/tawuniya/}{\textbf{Tawuniya}}}{11/2024 -- Present}{Riyadh, KSA (Remote)}
 \begin{itemize}
-\item Developing the \href{https://play.google.com/store/apps/details?id=za.co.vitalitydrive.tawuniya}{\textbf{Tawuniya Drive App}}, a mobility and insurance companion app enhancing driving safety through telematics and real-time user engagement features.
-\item Collaborated on the \textbf{Tawuniya Drive SDK}, a Kotlin Multiplatform (KMP) SDK encapsulating domain \& data layers to ensure consistency, scalability, and developer productivity across shared modules.
-\item Working on migrating native applications to \textbf{Flutter}, bridging native platform SDKs via \textbf{Method Channels} and applying \textbf{BLoC} state management with \textbf{Clean Architecture}.
+    \item \textbf{Primary owner} of \href{https://play.google.com/store/apps/details?id=za.co.vitalitydrive.tawuniya}{\textbf{Tawuniya Drive Android}} (93\% of commits) and shared \textbf{KMP SDK} (73\% of commits) powering domain/data layers.
+    \item \textbf{16KB \& Vendor SDK fixes:} Built 16KB SQLCipher AAR + CI ABI checks (Android 15/16) and \texttt{VehicleSdkPatchPlugin} (Gradle bytecode patcher) to eliminate closed-source vendor AAR crashes.
+    \item \textbf{Build modernization:} Migrated Kapt $\rightarrow$ KSP, Target SDK 36, AGP 9.1/Gradle 9.3, resolved Kotlin 2.3 + Hilt 2.57 conflict, and replaced WebView PDFs with native \texttt{PdfRenderer}.
+    \item \textbf{Integration \& CI/CD:} Built WebView/native API bridge (\texttt{ShihabApiBridge}) and automated Codemagic pipelines with AI-assisted TDD workflows.
 \end{itemize}
 \divider
 
-\cvevent{Mobile Application Developer}{| \href{https://www.linkedin.com/company/thekupe-consultancy/}{\textbf{The Kupe Consultancy}}}{03/2024 -- 11/2024}{Remote}
+\cvevent{Mobile Application Developer (KMP / Android)}{| \href{https://www.linkedin.com/company/thekupe-consultancy/}{\textbf{The Kupe Consultancy}}}{03/2024 -- 11/2024}{Remote}
 \begin{itemize}
-\item Fully developed 2 KMP production apps: \hyperlink{ion}{\textbf{Ion Community}} (residential community platform, MVI + Compose Multiplatform) and \textbf{Ures} (real estate CRM for lead \& property management), applying \textbf{Clean Architecture} and \textbf{Ktor Client}.
+    \item Delivered 2 production KMP apps end-to-end: \hyperlink{ion}{\textbf{Ion Community}} (MVI + Compose Multiplatform) and \hyperlink{ures}{\textbf{Ures}} (real estate CRM), using \textbf{Clean Architecture} and \textbf{Ktor Client}.
 \end{itemize}
 \divider
 
 \cvevent{Mid-Level Mobile Apps Developer}{| \href{https://www.linkedin.com/company/dtag/}{\textbf{DTag}}}{07/2022 -- 03/2024}{Cairo, Egypt}
 \begin{itemize}
-\item Contributed to 2 mobile apps:
-\begin{itemize}
-\item \hyperlink{whizzy}{\textbf{Whizzy}} (iOS) Mobile app designed to simplify the process of renting vehicles for short rides.
-\item \hyperlink{samoolah}{\textbf{Samoolah}} (Android) Services provider app with dual distributions: customer-facing app and technician/driver app.
-\end{itemize}
+    \item Built \hyperlink{samoolah}{\textbf{Samoolah}} (Android, Jetpack Compose, dual customer/technician apps) and contributed to \hyperlink{whizzy}{\textbf{Whizzy}} (iOS, SwiftUI vehicle rentals).
 \end{itemize}
 \divider
 
-
-
 \cvevent{Junior Software/Android Developer}{| \href{https://www.linkedin.com/company/virtualworkernow/}{\textbf{Virtual Worker Now}} \& \href{https://www.linkedin.com/company/elmnassa/}{\textbf{ElMnassa Innovation}}}{07/2021 -- 07/2022}{Cairo, Egypt}
 \begin{itemize}
-\item Contributed to multiple mobile apps including \hyperlink{pet_materices}{\textbf{Pet Matrices}} (iOS) and the \href{https://virtualcoursesnow.com/vcn-home/}{\textbf{VirtualCoursesNow}} website.
+    \item Contributed to mobile and web products including \hyperlink{pet_materices}{\textbf{Pet Matrices}} (iOS) and \href{https://virtualcoursesnow.com/vcn-home/}{\textbf{VirtualCoursesNow}}.
 \end{itemize}
-
 
 % ----- EXPERIENCE -----
 
@@ -194,32 +160,27 @@ Skilled in product thinking, identifying critical business opportunities and enh
 \cvtag{Kotlin}
 \cvtag{Java}
 \cvtag{Swift}
-\cvtag{Dart}
 
 \cvsection{Frameworks}
 \cvtag{Android}
 \cvtag{KMP}
 \cvtag{iOS}
-\cvtag{Flutter}
 
-\cvsection{Android Tools}
+\cvsection{Android \& KMP Tools}
 \cvtag{Compose}
-\cvtag{Coroutines}
-\cvtag{Retrofit}
+\cvtag{Coroutines \& Flow}
+\cvtag{Ktor \& Retrofit}
 \cvtag{Koin \& Hilt}
 \cvtag{WorkManager}
 \cvtag{Room}
+\cvtag{KSP \& Gradle}
 
 
-\cvsection{IOS Tools}
+\cvsection{iOS Tools}
 \cvtag{SwiftUI}
 \cvtag{UIKit}
 \cvtag{Core Data}
 \cvtag{Combine}
-
-\cvsection{Flutter Tools}
-\cvtag{BLoC}
-\cvtag{Method Channels}
 
 \switchcolumn
 
@@ -236,36 +197,19 @@ Skilled in product thinking, identifying critical business opportunities and enh
 \cvsection{SKILLS \& EXPERTISE}
 {\normalsize\begin{itemize}
 
-\item \textbf{Software Architecture}: Expert in \textbf{MVVM, Clean Architecture}, \& \textbf{SOLID}.
-\item \textbf{Async Programming}: Coroutines, GCD, and Rx for concurrency.
-\item \textbf{Design Patterns}: Applying proven patterns for scalable Apps.
-\item \textbf{Cross-Platform Development}: Kotlin Multiplatform and Flutter for shared logic \& UI.
-\item \textbf{Networking \& API Design}: REST, WebSockets, GraphQL, and caching.
-\item \textbf{Database \& Persistence}: Room, Core Data, and advanced caching.
-\item \textbf{Dependency Injection}: Expertise in Dagger Hilt, Koin \& DI concepts
-\item \textbf{Testing \& CI/CD}: Unit tests, UI tests, and automated pipelines.
+\item \textbf{Software Architecture}: Expert in \textbf{MVVM, MVI, Clean Architecture}, \& \textbf{SOLID}.
+\item \textbf{Async Programming}: Coroutines, StateFlow, GCD, and Combine for concurrency.
+\item \textbf{Cross-Platform Development}: Kotlin Multiplatform (KMP) and Compose Multiplatform for shared logic \& UI.
+\item \textbf{SDK \& Build Engineering}: KMP SDKs, custom Gradle plugins, bytecode patching, and feature-based modularization.
+\item \textbf{Networking \& API Design}: Ktor, Retrofit, REST, WebSockets, GraphQL, and caching.
+\item \textbf{Database \& Persistence}: Room, SQLCipher, Core Data, and offline-first caching.
+\item \textbf{Dependency Injection}: Dagger Hilt, Koin, and DI architecture.
 \item \textbf{Declarative UI}: Jetpack Compose, Compose Multiplatform, and SwiftUI.
-\item \textbf{State Management}: MVI, BLoC, and MVVM for reactive, predictable UI.
-\item \textbf{SDK \& Modular Arch}: Building KMP SDKs and feature-based modular apps.
+\item \textbf{Testing \& CI/CD}: Unit \& UI tests (TDD, fakes), Codemagic CI/CD, and automated ABI/16KB checks.
 
 \end{itemize}}
 
 
-%% ----- Books -----
-%\cvsection{Recent Books Readings}
-%\begin{multicols}{3}
-%
-%{\small\begin{itemize}
-%\item[\textcolor{PrimaryColor}{\faBook}] Clean Mobile Arch.
-%\item[\textcolor{PrimaryColor}{\faBook}] Clean Arch.
-%\item[\textcolor{PrimaryColor}{\faBook}] Gradle for Android
-%\item[\textcolor{PrimaryColor}{\faBook}] Head First OOA/D
-%\item[\textcolor{PrimaryColor}{\faBook}] Algos Unplugged
-%\item[\textcolor{PrimaryColor}{\faTrello}] \href{https://trello.com/b/pkZlgQVu/my-readings-board}{My book list: \textbf{\textcolor{TertiaryColor}{HERE}}}
-%\end{itemize}}
-%\end{multicols}
-
-% ----- Books -----
 \end{paracol}
 
 \cvsection{Projects}
@@ -274,14 +218,11 @@ Skilled in product thinking, identifying critical business opportunities and enh
 \cvsubsection{\color{AndroidGreenColor}\faAndroid Android Projects}
 \vspace{2px}
 
-
-
-
 \cvevent{\color{AndroidGreenColor}}{\cvrepo{\color{AndroidGreenColor}\underline{\textbf{Tawuniya Drive}|\faGooglePlay\faAndroid}}{https://play.google.com/store/apps/details?id=za.co.vitalitydrive.tawuniya}}{}{}
 \begin{itemize}
-\item A mobility and insurance companion app designed to enhance driving safety and user experience.
-\item \textbf{Tech Stack}: Jetpack Compose, Hilt, Coroutines, Kotlinx Serialization, Retrofit
-\item \textbf{CI/CD}: Configured automated build and deployment pipelines using Codemagic
+\item Mobility and insurance companion app enhancing driving safety through telematics and real-time engagement features.
+\item \textbf{Tech Stack}: Jetpack Compose, KMP SDK, Hilt, KSP, Coroutines \& Flow, Kotlinx Serialization, Retrofit, Gradle 9.3
+\item \textbf{CI/CD}: Automated build, 16KB native-lib verification, and deployment pipelines via Codemagic
 \end{itemize}
 \divider
 
@@ -293,44 +234,6 @@ Skilled in product thinking, identifying critical business opportunities and enh
 \item \textbf{Tech Stack}: MVVM, Modularization, Jetpack Compose, Retrofit, Navigation Component, Kotlin Coroutines \& Flows
 \end{itemize}
 \divider
-
-
-\vspace{6px}
-\cvsubsection{\color{FlutterBlueColor}\fluttericon Flutter Projects}
-\vspace{2px}
-
-\cvevent{}{\cvrepo{\color{FlutterBlueColor}\underline{\textbf{Homer}|\fluttericon\faGithub}}{https://github.com/eng-mohamedalmahdy/Homer}}{}{}
-\begin{itemize}
-\item Cross-platform stories and legends app delivering rich narrative content with a clean, immersive reading experience.
-\item \textbf{Tech Stack}: Flutter, Dart, BLoC, Clean Architecture, Dio, Material Design 3
-\end{itemize}
-\divider
-
-
-
-\vspace{6px}
-\cvsubsection{\color{SwiftOrangeColor}\faApple iOS Projects}
-\vspace{2px}
-
-
-\hypertarget{whizzy}{}
-\cvevent{}{\cvrepo{\color{SwiftOrangeColor}\underline{\textbf{Whizzy}|\faApple}}{https://github.com/eng-mohamedalmahdy/Whizzy-overview}}{}{}
-\begin{itemize}
-\item Vehicle rental mobile app designed to simplify the process of renting vehicles for short rides with seamless booking experience.
-\item \textbf{Tech Stack}: SwiftUI, MVVM, Alamofire, Kingfisher, Combine \& GCD
-\end{itemize}
-\divider
-
-
-
-\hypertarget{pet_materices}{}
-\cvevent{\color{SwiftOrangeColor}\textbf{Pet Matrices}}{\cvrepo{\color{SwiftOrangeColor}|\faLock\faApple}{}}{}{}
-\begin{itemize}
-\item Pet lifestyle application for tracking pet activities, calorie intake, health conditions, and receiving expert veterinary advice.
-\item \textbf{Tech Stack}: SwiftUI, MVVM, REST API, Swift GCD
-\end{itemize}
-\divider
-
 
 
 \vspace{6px}
@@ -354,14 +257,34 @@ Skilled in product thinking, identifying critical business opportunities and enh
 \item \textbf{Tech Stack}: MVI, Compose Multiplatform, Ktor, Voyager Navigation, KotlinX Serialization, KAMEL
 \end{itemize}
 \divider
-%hyperlink
 
 \hypertarget{ures}{}
-
 \cvevent{\color{KotlinPurbleBlueColor}\textbf{Ures}| \kotlinicon }{}{}{}
 \begin{itemize}
 \item Real estate CRM companion app designed to help sales agents and brokers manage leads, properties, and client interactions efficiently.
 \item \textbf{Tech Stack}: MVI, Compose Multiplatform, Ktor, KotlinX Serialization, Coil
+\end{itemize}
+\divider
+
+
+\vspace{6px}
+\cvsubsection{\color{SwiftOrangeColor}\faApple iOS Projects}
+\vspace{2px}
+
+\hypertarget{whizzy}{}
+\cvevent{}{\cvrepo{\color{SwiftOrangeColor}\underline{\textbf{Whizzy}|\faApple}}{https://github.com/eng-mohamedalmahdy/Whizzy-overview}}{}{}
+\begin{itemize}
+\item Vehicle rental mobile app designed to simplify the process of renting vehicles for short rides with seamless booking experience.
+\item \textbf{Tech Stack}: SwiftUI, MVVM, Alamofire, Kingfisher, Combine \& GCD
+\end{itemize}
+\divider
+
+
+\hypertarget{pet_materices}{}
+\cvevent{\color{SwiftOrangeColor}\textbf{Pet Matrices}}{\cvrepo{\color{SwiftOrangeColor}|\faLock\faApple}{}}{}{}
+\begin{itemize}
+\item Pet lifestyle application for tracking pet activities, calorie intake, health conditions, and receiving expert veterinary advice.
+\item \textbf{Tech Stack}: SwiftUI, MVVM, REST API, Swift GCD
 \end{itemize}
 \divider
 
